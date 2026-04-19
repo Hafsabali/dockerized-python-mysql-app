@@ -3,7 +3,7 @@ __pycache__/
 *.pyc
 .env
 *.log
-.DS_Store
+.DS_Store:wq:
 .vscode/
 .idea/
 servers.txt
